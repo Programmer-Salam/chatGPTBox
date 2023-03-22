@@ -1,9 +1,9 @@
 {
   "name": "chatgptbox",
   "scripts": {
-    "build": "node build.mjs --production",
-    "build:safari": "bash ./safari/build.sh",
-    "dev": "node build.mjs --development",
+    "build": "node init && node build.mjs --production",
+    "build:safari": "node init && bash ./safari/build.sh",
+    "dev": "node init && node build.mjs --development",
     "analyze": "node build.mjs --analyze",
     "lint": "eslint --ext .js,.mjs,.jsx .",
     "lint:fix": "eslint --ext .js,.mjs,.jsx . --fix",
